@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Oliver — « Le Titan Enchaîné » · Candidature Collège Zeus</title>
+<meta name="description" content="Dossier de recrutement d'Oliver, attaquant de pointe, pour le Collège Zeus.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400;1,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#07090f; --bg2:#0c1019; --card:#101624; --line:rgba(212,175,95,.22);
+  --gold:#d4af5f; --gold2:#f3dc9a; --blue:#6fb3ff; --blue2:#a9d4ff; --txt:#dfe3ec; --mut:#8c95a8; --red:#d6504a;
+  --serif:'Cinzel','Trajan Pro',Georgia,serif; --body:'Inter',system-ui,sans-serif; --ital:'Cormorant Garamond',Georgia,serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--txt);font-family:var(--body);font-weight:300;line-height:1.7;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;
+  background:radial-gradient(1200px 600px at 80% -10%,rgba(111,179,255,.09),transparent 60%),radial-gradient(900px 500px at 0% 40%,rgba(212,175,95,.06),transparent 60%)}
+a{color:inherit}
+.wrap{max-width:1140px;margin:0 auto;padding:0 28px;position:relative;z-index:1}
+h1,h2,h3{font-family:var(--serif);font-weight:700;letter-spacing:.04em;line-height:1.15}
+.gold{background:linear-gradient(180deg,var(--gold2),var(--gold) 60%,#a8832f);-webkit-background-clip:text;background-clip:text;color:transparent}
+
+/* NAV */
+nav{position:fixed;top:0;left:0;right:0;z-index:50;transition:.3s;padding:16px 0}
+nav.s{background:rgba(7,9,15,.85);backdrop-filter:blur(12px);border-bottom:1px solid var(--line);padding:10px 0}
+nav .wrap{display:flex;justify-content:space-between;align-items:center}
+.logo{font-family:var(--serif);font-weight:900;letter-spacing:.25em;font-size:.95rem;color:var(--gold);text-decoration:none;display:flex;align-items:center;gap:10px}
+nav ul{display:flex;gap:26px;list-style:none}
+nav ul a{font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;text-decoration:none;color:var(--mut);transition:.2s}
+nav ul a:hover{color:var(--gold2)}
+@media(max-width:900px){nav ul{display:none}}
+
+/* HERO */
+.hero{min-height:100vh;position:relative;display:flex;align-items:center;overflow:hidden;padding:120px 0 80px}
+.hero svg.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:30px;align-items:center}
+.eyebrow{font-size:.75rem;letter-spacing:.45em;text-transform:uppercase;color:var(--gold)}
+.hero h1{font-size:clamp(3.4rem,9vw,7rem);margin:14px 0 6px;letter-spacing:.08em}
+.hero .sub{font-family:var(--ital);font-style:italic;font-size:clamp(1.4rem,3vw,2.1rem);color:var(--blue2)}
+.hero p.lead{max-width:520px;margin:22px 0 34px;color:var(--mut);font-size:1.02rem}
+.tags{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:34px}
+.tag{border:1px solid var(--line);padding:7px 16px;border-radius:99px;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gold2);background:rgba(212,175,95,.05)}
+.btn{display:inline-block;padding:15px 34px;font-family:var(--serif);letter-spacing:.2em;font-size:.8rem;text-decoration:none;color:#1a1305;background:linear-gradient(180deg,var(--gold2),var(--gold));border-radius:2px;transition:.25s;box-shadow:0 8px 30px rgba(212,175,95,.25)}
+.btn:hover{transform:translateY(-3px);box-shadow:0 14px 40px rgba(212,175,95,.4)}
+.hero-art{position:relative;aspect-ratio:1;max-width:520px;margin:auto;width:100%}
+.hero-art svg{width:100%;height:100%;overflow:visible}
+.float{animation:fl 6s ease-in-out infinite}
+@keyframes fl{50%{transform:translateY(-14px)}}
+.bolt{animation:flash 5s infinite}
+@keyframes flash{0%,90%,100%{opacity:.35}92%{opacity:1}94%{opacity:.4}96%{opacity:1}}
+.scroll{position:absolute;bottom:26px;left:50%;transform:translateX(-50%);font-size:.65rem;letter-spacing:.4em;color:var(--mut);text-transform:uppercase;z-index:2}
+@media(max-width:900px){.hero .wrap{grid-template-columns:1fr;text-align:center}.hero p.lead{margin-inline:auto}.tags{justify-content:center}.hero-art{max-width:340px;order:-1}}
+
+/* SECTIONS */
+section{padding:110px 0;position:relative}
+.sec-head{text-align:center;margin-bottom:64px}
+.num{font-family:var(--serif);font-size:.8rem;letter-spacing:.5em;color:var(--gold)}
+.sec-head h2{font-size:clamp(1.9rem,4vw,3rem);margin:10px 0 18px}
+.meander{height:14px;width:220px;margin:0 auto;opacity:.8;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='28' height='14' viewBox='0 0 28 14'%3E%3Cpath d='M0 13V1h12v9H5V5h4' fill='none' stroke='%23d4af5f' stroke-width='1.5'/%3E%3Cpath d='M14 13V1h12v9h-7V5h4' fill='none' stroke='%23d4af5f' stroke-width='1.5' transform='translate(0 0)'/%3E%3C/svg%3E") repeat-x}
+.alt{background:linear-gradient(180deg,transparent,var(--bg2) 15%,var(--bg2) 85%,transparent)}
+.card{background:linear-gradient(160deg,rgba(21,29,46,.9),rgba(12,16,26,.9));border:1px solid var(--line);border-radius:6px;padding:30px;position:relative;transition:.3s}
+.card:hover{border-color:rgba(212,175,95,.55);transform:translateY(-4px);box-shadow:0 20px 50px rgba(0,0,0,.4)}
+.card:before{content:"";position:absolute;top:-1px;left:24px;width:46px;height:2px;background:var(--gold)}
+.card h3{font-size:1.05rem;margin-bottom:10px;color:var(--gold2)}
+.card p{color:var(--mut);font-size:.95rem}
+.grid{display:grid;gap:22px}
+.g2{grid-template-columns:repeat(2,1fr)}.g3{grid-template-columns:repeat(3,1fr)}.g4{grid-template-columns:repeat(4,1fr)}
+@media(max-width:900px){.g2,.g3,.g4{grid-template-columns:1fr}}
+@media(min-width:901px) and (max-width:1100px){.g4{grid-template-columns:repeat(2,1fr)}}
+.ico{width:54px;height:54px;margin-bottom:16px}
+
+/* HRP */
+.stat{text-align:center;padding:34px 20px}
+.stat b{display:block;font-family:var(--serif);font-size:2.6rem;color:var(--gold2);line-height:1.1}
+.stat span{font-size:.72rem;letter-spacing:.25em;text-transform:uppercase;color:var(--mut)}
+
+/* TACTIC */
+.tact{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
+@media(max-width:900px){.tact{grid-template-columns:1fr}}
+.pitch{border:1px solid var(--line);border-radius:8px;overflow:hidden;background:#0a1410}
+.pitch svg{display:block;width:100%}
+.bar{margin:0 0 20px}
+.bar div.l{display:flex;justify-content:space-between;font-size:.78rem;letter-spacing:.15em;text-transform:uppercase;color:var(--txt);margin-bottom:7px}
+.bar div.t{height:6px;background:rgba(255,255,255,.07);border-radius:9px;overflow:hidden}
+.bar i{display:block;height:100%;width:0;border-radius:9px;background:linear-gradient(90deg,var(--gold),var(--gold2));transition:width 1.6s cubic-bezier(.2,.8,.2,1)}
+.on .bar i{width:var(--w)}
+.quote-big{font-family:var(--ital);font-style:italic;font-size:1.5rem;color:var(--blue2);border-left:2px solid var(--gold);padding-left:22px;margin:30px 0 0}
+
+/* TIMELINE */
+.tl{position:relative;max-width:900px;margin:auto}
+.tl:before{content:"";position:absolute;left:50%;top:0;bottom:0;width:1px;background:linear-gradient(var(--gold),transparent)}
+.step{display:grid;grid-template-columns:1fr 1fr;gap:70px;margin-bottom:54px;position:relative}
+.step:nth-child(even) .card{grid-column:2}
+.step:nth-child(odd) .card{grid-column:1;text-align:right}
+.step:nth-child(odd) .card:before{left:auto;right:24px}
+.step .dot{position:absolute;left:50%;top:26px;width:46px;height:46px;transform:translateX(-50%);border-radius:50%;background:var(--bg);border:1px solid var(--gold);display:grid;place-items:center;font-family:var(--serif);color:var(--gold2);z-index:2;box-shadow:0 0 0 6px var(--bg),0 0 25px rgba(212,175,95,.3)}
+@media(max-width:900px){.tl:before{left:23px}.step{grid-template-columns:1fr;padding-left:70px;gap:0}.step .dot{left:23px}.step:nth-child(n) .card{grid-column:1;text-align:left}.step:nth-child(odd) .card:before{left:24px;right:auto}}
+
+/* PSYCHE */
+.psy .card{padding-top:34px}
+.flaw{display:grid;grid-template-columns:90px 1fr;gap:24px;align-items:center}
+.flaw svg{width:90px;height:90px}
+@media(max-width:600px){.flaw{grid-template-columns:1fr}}
+.flaw .card:before{background:var(--red)}
+.flaw h3{color:#f0a19c}
+
+/* OBJECTIFS */
+.tabs{display:flex;justify-content:center;gap:10px;margin-bottom:34px;flex-wrap:wrap}
+.tabs button{background:none;border:1px solid var(--line);color:var(--mut);padding:11px 24px;font-family:var(--serif);letter-spacing:.14em;font-size:.76rem;cursor:pointer;border-radius:2px;transition:.25s}
+.tabs button.a,.tabs button:hover{color:#1a1305;background:var(--gold);border-color:var(--gold)}
+.panel{display:none}.panel.a{display:grid;animation:in .6s}
+@keyframes in{from{opacity:0;transform:translateY(14px)}}
+
+/* PHASES */
+.phases{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;position:relative}
+@media(max-width:900px){.phases{grid-template-columns:1fr}}
+.phase{padding:0;overflow:hidden}
+.phase .art{height:170px;display:block;width:100%}
+.phase .in{padding:26px 28px 30px}
+.phase small{font-family:var(--serif);letter-spacing:.3em;color:var(--gold);font-size:.7rem}
+.phase h3{font-size:1.25rem;margin:6px 0 10px}
+
+/* RELATIONS */
+.rel{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+@media(max-width:900px){.rel{grid-template-columns:1fr}}
+.net{max-width:560px;margin:0 auto 50px}
+.net svg{width:100%}
+
+/* EXTRAITS */
+.extract{max-width:860px;margin:0 auto 50px;background:linear-gradient(160deg,#121a2b,#0b0f19);border:1px solid var(--line);padding:50px 56px;position:relative;border-radius:4px}
+.extract:before{content:"“";position:absolute;top:-6px;left:26px;font-family:var(--serif);font-size:7rem;color:var(--gold);opacity:.25;line-height:1}
+.extract h3{color:var(--gold2);font-size:1.15rem;margin-bottom:6px}
+.extract .k{font-size:.7rem;letter-spacing:.3em;color:var(--blue);text-transform:uppercase;display:block;margin-bottom:22px}
+.extract p{font-family:var(--ital);font-size:1.28rem;line-height:1.75;color:#cfd5e3;margin-bottom:14px}
+.extract p em{color:var(--gold2)}
+.extract .scene{display:block;width:100%;height:120px;margin-bottom:26px;border-radius:3px}
+@media(max-width:700px){.extract{padding:36px 24px}}
+
+/* CLOSING */
+.final{text-align:center;overflow:hidden}
+.final h2{font-size:clamp(2rem,5vw,3.6rem);margin-bottom:20px}
+.final p{max-width:640px;margin:0 auto 14px;color:var(--mut)}
+footer{border-top:1px solid var(--line);padding:34px 0;text-align:center;font-size:.72rem;letter-spacing:.3em;color:var(--mut);text-transform:uppercase;position:relative;z-index:1}
+
+.rv{opacity:0;transform:translateY(30px);transition:1s cubic-bezier(.2,.8,.2,1)}
+.rv.on{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute"><defs>
+  <linearGradient id="gg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f3dc9a"/><stop offset="1" stop-color="#a8832f"/></linearGradient>
+  <linearGradient id="bb" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d8ecff"/><stop offset="1" stop-color="#4f9bf0"/></linearGradient>
+  <symbol id="ball" viewBox="-50 -50 100 100">
+    <circle r="48" fill="#f4f1e8" stroke="url(#gg)" stroke-width="2.5"/>
+    <polygon points="0,-16 15,-5 9,13 -9,13 -15,-5" fill="#12151f"/>
+    <g stroke="#12151f" stroke-width="2" fill="none"><path d="M0-16V-40M15-5L38-13M9 13L24 33M-9 13L-24 33M-15-5L-38-13"/></g>
+    <g fill="#12151f"><polygon points="0,-48 14,-40 10,-30 -10,-30 -14,-40"/><polygon points="46,-14 40,-2 28,-6 28,-22 38,-26"/><polygon points="-46,-14 -40,-2 -28,-6 -28,-22 -38,-26"/><polygon points="28,34 14,40 8,30 18,22 30,24"/><polygon points="-28,34 -14,40 -8,30 -18,22 -30,24"/></g>
+  </symbol>
+  <symbol id="column" viewBox="0 0 60 400">
+    <rect x="0" y="0" width="60" height="16" fill="url(#gg)"/><rect x="6" y="16" width="48" height="8" fill="#8a6c26"/>
+    <rect x="10" y="24" width="40" height="352" fill="#1a2234"/>
+    <g stroke="#2a3550" stroke-width="2"><path d="M20 24V376M30 24V376M40 24V376"/></g>
+    <rect x="6" y="376" width="48" height="8" fill="#8a6c26"/><rect x="0" y="384" width="60" height="16" fill="url(#gg)"/>
+  </symbol>
+  <symbol id="link" viewBox="0 0 60 30"><rect x="3" y="3" width="54" height="24" rx="12" fill="none" stroke="url(#gg)" stroke-width="6"/></symbol>
+</defs></svg>
+
+<nav id="nav"><div class="wrap">
+  <a href="#top" class="logo"><svg width="22" height="26" viewBox="0 0 40 48"><path d="M24 0 4 26h14l-4 22L36 20H22z" fill="url(#gg)"/></svg>ZEUS</a>
+  <ul><li><a href="#profil">Profil</a></li><li><a href="#histoire">Histoire</a></li><li><a href="#psy">Caractère</a></li><li><a href="#objectifs">Objectifs</a></li><li><a href="#evolution">Évolution</a></li><li><a href="#extraits">Extraits</a></li></ul>
+</div></nav>
+
+<!-- HERO -->
+<header class="hero" id="top">
+  <svg class="bg" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+    <defs><radialGradient id="glow" cx=".72" cy=".45" r=".55"><stop offset="0" stop-color="#2a4d85" stop-opacity=".55"/><stop offset="1" stop-color="#07090f" stop-opacity="0"/></radialGradient></defs>
+    <rect width="1440" height="900" fill="url(#glow)"/>
+    <g opacity=".5"><use href="#column" x="40" y="120" width="60" height="400" transform="scale(1.5) translate(-20 10)" /><use href="#column" x="1280" y="120" width="60" height="400"/></g>
+    <g stroke="#6fb3ff" stroke-opacity=".12" fill="none"><circle cx="1040" cy="400" r="260"/><circle cx="1040" cy="400" r="360"/><circle cx="1040" cy="400" r="470"/></g>
+    <g fill="#d4af5f" opacity=".5"><circle cx="200" cy="200" r="1.5"/><circle cx="420" cy="120" r="1"/><circle cx="700" cy="220" r="1.5"/><circle cx="900" cy="90" r="1"/><circle cx="1200" cy="160" r="1.5"/><circle cx="300" cy="700" r="1"/><circle cx="1350" cy="640" r="1.5"/><circle cx="780" cy="820" r="1"/></g>
+  </svg>
+  <div class="wrap">
+    <div class="rv on">
+      <div class="eyebrow">Dossier de recrutement · Collège Zeus</div>
+      <h1 class="gold">OLIVER</h1>
+      <div class="sub">« Le Titan Enchaîné »</div>
+      <p class="lead">Une force brute domptée et mise au service de l'Olympe. Attaquant de pointe forgé dans la rue, à la recherche de la seule institution à la hauteur de son ambition.</p>
+      <div class="tags"><span class="tag">Attaquant de pointe</span><span class="tag">Buteur pur</span><span class="tag">Frappe lourde</span></div>
+      <a href="#histoire" class="btn">DÉCOUVRIR SON HISTOIRE</a>
+    </div>
+    <div class="hero-art rv on">
+      <svg viewBox="0 0 500 500" class="float" role="img" aria-label="Ballon doré entouré de chaînes brisées et d'un éclair">
+        <defs><radialGradient id="halo"><stop offset="0" stop-color="#6fb3ff" stop-opacity=".55"/><stop offset="1" stop-color="#6fb3ff" stop-opacity="0"/></radialGradient></defs>
+        <circle cx="250" cy="250" r="240" fill="url(#halo)"/>
+        <circle cx="250" cy="250" r="200" fill="none" stroke="url(#gg)" stroke-width="1.5" stroke-dasharray="3 9"/>
+        <circle cx="250" cy="250" r="170" fill="none" stroke="#d4af5f" stroke-opacity=".3"/>
+        <g class="bolt"><path d="M300 20 150 270h90l-40 210 190-280h-100z" fill="url(#bb)" opacity=".9"/><path d="M300 20 150 270h90l-40 210 190-280h-100z" fill="none" stroke="#fff" stroke-width="2" opacity=".7"/></g>
+        <use href="#ball" x="150" y="150" width="200" height="200"/>
+        <!-- chains -->
+        <g transform="rotate(-24 250 250)">
+          <use href="#link" x="20" y="235" width="60" height="30"/><use href="#link" x="62" y="235" width="60" height="30" transform="rotate(90 92 250)"/><use href="#link" x="104" y="235" width="60" height="30"/>
+          <g transform="translate(-6 -14) rotate(-14 170 250)"><use href="#link" x="150" y="235" width="60" height="30" transform="rotate(90 180 250)"/></g>
+        </g>
+        <g transform="rotate(-24 250 250)">
+          <g transform="translate(14 22) rotate(12 340 250)"><use href="#link" x="318" y="235" width="60" height="30"/></g>
+          <use href="#link" x="372" y="235" width="60" height="30" transform="rotate(90 402 250)"/><use href="#link" x="414" y="235" width="60" height="30"/>
+        </g>
+        <g fill="#f3dc9a"><circle cx="200" cy="210" r="3"/><circle cx="318" cy="300" r="2.5"/><circle cx="270" cy="170" r="2"/><circle cx="332" cy="226" r="3"/></g>
+        <g stroke="#f3dc9a" stroke-width="2" stroke-linecap="round"><path d="M178 238l-14-6M182 266l-16 4M322 246l16-8M318 270l14 8"/></g>
+      </svg>
+    </div>
+  </div>
+  <div class="scroll">Défiler ↓</div>
+</header>
+
+<!-- 1 HRP -->
+<section id="profil"><div class="wrap">
+  <div class="sec-head rv"><div class="num">I</div><h2>Le <span class="gold">Joueur</span> derrière Oliver</h2><div class="meander"></div></div>
+  <div class="grid g4 rv">
+    <div class="card stat"><b>21</b><span>ans · joueur HRP</span></div>
+    <div class="card stat"><b data-count="3700">3 700</b><span>heures sur Garry's Mod</span></div>
+    <div class="card stat"><b>Serious</b><span>RP & compétitif</span></div>
+    <div class="card stat"><b>7/7</b><span>Actif semaine & week-end</span></div>
+  </div>
+  <div class="grid g2 rv" style="margin-top:22px">
+    <div class="card"><h3>Parcours Roleplay</h3><p>Habitué de longue date aux serveurs Serious RP et compétitifs. Maîtrise parfaite du développement de personnages complexes, de la gestion des rivalités, des scènes de tension en vestiaire et du fair-play lors des matchs officiels.</p></div>
+    <div class="card"><h3>Disponibilités</h3><p>Très actif en semaine comme le week-end pour assurer une présence régulière aux entraînements, aux scènes internes de l'équipe et aux tournois.</p></div>
+  </div>
+</div></section>
+
+<!-- 2 Profil tactique -->
+<section class="alt" id="tactique"><div class="wrap">
+  <div class="sec-head rv"><div class="num">II</div><h2>Profil <span class="gold">Tactique</span></h2><div class="meander"></div></div>
+  <div class="tact rv" id="tact">
+    <div class="pitch">
+      <svg viewBox="0 0 600 400" aria-label="Terrain : zones d'action d'Oliver">
+        <defs>
+          <radialGradient id="heat"><stop offset="0" stop-color="#d4af5f" stop-opacity=".75"/><stop offset="1" stop-color="#d4af5f" stop-opacity="0"/></radialGradient>
+          <marker id="ar" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0 0l8 4-8 4z" fill="#a9d4ff"/></marker>
+        </defs>
+        <rect width="600" height="400" fill="#0b1812"/>
+        <g fill="#0e1f17"><rect x="0" width="75" height="400"/><rect x="150" width="75" height="400"/><rect x="300" width="75" height="400"/><rect x="450" width="75" height="400"/></g>
+        <g fill="none" stroke="#e7ecdf" stroke-opacity=".55" stroke-width="2">
+          <rect x="20" y="20" width="560" height="360"/><path d="M300 20V380"/><circle cx="300" cy="200" r="50"/>
+          <rect x="20" y="110" width="90" height="180"/><rect x="20" y="155" width="34" height="90"/>
+          <rect x="490" y="110" width="90" height="180"/><rect x="546" y="155" width="34" height="90"/>
+        </g>
+        <ellipse cx="500" cy="200" rx="110" ry="130" fill="url(#heat)"/>
+        <ellipse cx="440" cy="130" rx="70" ry="60" fill="url(#heat)" opacity=".6"/>
+        <g fill="none" stroke="#a9d4ff" stroke-width="2.5" stroke-dasharray="7 6" marker-end="url(#ar)">
+          <path d="M380 260Q430 230 478 212"/><path d="M360 160Q420 170 480 192"/><path d="M420 110Q470 150 500 188"/>
+        </g>
+        <g stroke="url(#gg)" stroke-width="4" stroke-linecap="round" fill="none"><path d="M395 215 575 200"/></g>
+        <circle cx="395" cy="215" r="9" fill="#f4f1e8" stroke="#d4af5f" stroke-width="2"/>
+        <circle cx="500" cy="200" r="12" fill="#d4af5f"/><text x="500" y="204" font-size="11" font-family="Cinzel" font-weight="700" text-anchor="middle" fill="#1a1305">O</text>
+        <text x="30" y="395" font-size="10" fill="#9fb1a4" letter-spacing="3" font-family="Inter">ZONE D'IMPACT · FRAPPES MI-DISTANCE · PIVOT</text>
+      </svg>
+    </div>
+    <div>
+      <div class="bar"><div class="l"><span>Puissance de frappe</span><span>96</span></div><div class="t"><i style="--w:96%"></i></div></div>
+      <div class="bar"><div class="l"><span>Pressing</span><span>92</span></div><div class="t"><i style="--w:92%"></i></div></div>
+      <div class="bar"><div class="l"><span>Présence physique</span><span>94</span></div><div class="t"><i style="--w:94%"></i></div></div>
+      <div class="bar"><div class="l"><span>Jeu en pivot</span><span>85</span></div><div class="t"><i style="--w:85%"></i></div></div>
+      <div class="bar"><div class="l"><span>Appels tranchants</span><span>90</span></div><div class="t"><i style="--w:90%"></i></div></div>
+      <p style="color:var(--mut);margin-top:24px">Attaquant « briseur de lignes » capable de fissurer n'importe quel bloc défensif par un pressing asphyxiant et une présence physique intimidante. Ses frappes lourdes contraignent les gardiens à relâcher le ballon, offrant des secondes balles décisives.</p>
+      <p class="quote-big">Collège Zeus — la seule institution à la hauteur de sa vision du football.</p>
+    </div>
+  </div>
+</div></section>
+
+<!-- 3 Histoire -->
+<section id="histoire"><div class="wrap">
+  <div class="sec-head rv"><div class="num">III</div><h2>L'Histoire <span class="gold">d'Oliver</span></h2><div class="meander"></div></div>
+  <div class="tl">
+    <div class="step rv"><div class="dot">I</div><div class="card"><h3>Forgé dans la rue et la compétition</h3><p>Oliver n'a jamais connu le confort des grandes académies. Dès son plus jeune âge, il apprend le football sur des terrains durs où seule la victoire compte. Chaque match est une question de fierté et de survie sportive : perdre n'est pas une option, ce qui forge un instinct de prédateur devant le but.</p></div></div>
+    <div class="step rv"><div class="dot">II</div><div class="card"><h3>Le plafond de verre</h3><p>Doté d'une frappe lourde et d'une intensité hors norme, il se heurte à deux murs. Son exigence impitoyable le rend incompatible avec les écoles qui brident les joueurs jugés trop rudes ou arrogants. Et il sent que son corps humain atteint une limite qu'un entraînement classique ne suffit plus à franchir.</p></div></div>
+    <div class="step rv"><div class="dot">III</div><div class="card"><h3>Le mystère de la Zeus</h3><p>En observant la domination quasi surnaturelle du Collège Zeus, Oliver comprend que cette équipe évolue dans une autre dimension. Sans connaître leurs secrets, il perçoit la différence physique abyssale avec le reste du circuit et soupçonne des protocoles d'entraînement capables de briser les limites humaines.</p></div></div>
+    <div class="step rv"><div class="dot">IV</div><div class="card"><h3>L'ascension vers l'Olympe</h3><p>Sans attache ni passé dans un autre club, il cherche par tous les moyens à se faire repérer par l'entourage de la Zeus. Son but n'est pas de porter un maillot prestigieux, mais de se hisser au niveau des « Dieux » et d'assumer le prix de cette transcendance.</p></div></div>
+  </div>
+</div></section>
+
+<!-- 4 Psychologie -->
+<section class="alt psy" id="psy"><div class="wrap">
+  <div class="sec-head rv"><div class="num">IV</div><h2>Caractère & <span class="gold">Psychologie</span></h2><div class="meander"></div></div>
+  <div class="grid g3 rv">
+    <div class="card">
+      <svg class="ico" viewBox="0 0 54 54" fill="none" stroke="url(#bb)" stroke-width="2.5" stroke-linecap="round"><path d="M27 4c4 10 14 14 14 28a14 14 0 0 1-28 0c0-8 5-10 6-18 4 3 6 6 8 12 2-4 3-9 0-22z" /><path d="M27 48a6 6 0 0 1-6-6c0-5 6-8 6-14 2 4 6 8 6 14a6 6 0 0 1-6 6z" stroke="url(#gg)"/></svg>
+      <h3>Une exigence froide et volcanique</h3><p>Sa colère est froide, tranchante, dirigée contre la médiocrité. Une passe approximative, un manque d'engagement ou une attitude timorée déclenchent immédiatement son mépris. Il épouse l'esthétique arrogante et impitoyable de la Zeus.</p>
+    </div>
+    <div class="card">
+      <svg class="ico" viewBox="0 0 54 54" fill="none" stroke="url(#gg)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M27 5 8 12v14c0 12 8 19 19 23 11-4 19-11 19-23V12z"/><path d="M28 14 19 28h7l-2 12 11-16h-7z" stroke="url(#bb)"/></svg>
+      <h3>Prêt à tout pour la victoire</h3><p>Seul le résultat compte. Il méprise la naïveté sportive : intimider l'adversaire, imposer un duel physique ou repousser ses limites jusqu'à l'épuisement pour faire trembler les filets, il le fait sans hésiter.</p>
+    </div>
+    <div class="card">
+      <svg class="ico" viewBox="0 0 54 54" fill="none" stroke="url(#gg)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M10 40c-4-8-4-18 2-26M44 40c4-8 4-18-2-26"/><path d="M12 14c4 2 6 6 6 10M42 14c-4 2-6 6-6 10M10 28c5 0 8 3 8 7M44 28c-5 0-8 3-8 7" /><path d="M27 12v34M20 46h14" stroke="url(#bb)"/><circle cx="27" cy="9" r="3" stroke="url(#bb)"/></svg>
+      <h3>Une loyauté acquise par la supériorité</h3><p>Il ne respecte que ceux qui prouvent leur excellence balle au pied. S'il rejoint la Zeus, c'est parce qu'il reconnaît la suprématie de son leader et se pliera à leur discipline tant que l'équipe incarnera la perfection.</p>
+    </div>
+  </div>
+  <div class="sec-head rv" style="margin:90px 0 36px"><div class="num">◆</div><h2 style="font-size:1.8rem">Failles <span class="gold">Psychologiques & Physiques</span></h2></div>
+  <div class="grid g2 flaw rv" style="grid-template-columns:repeat(2,1fr)">
+    <div class="card" style="display:grid;grid-template-columns:80px 1fr;gap:20px;align-items:start">
+      <svg viewBox="0 0 80 80" fill="none" stroke="#d6504a" stroke-width="2.5"><circle cx="40" cy="40" r="32" stroke-opacity=".3"/><circle cx="40" cy="40" r="22" stroke-opacity=".6"/><circle cx="40" cy="40" r="10"/><circle cx="40" cy="40" r="2" fill="#d6504a"/><path d="M40 2v18M40 60v18M2 40h18M60 40h18" stroke-linecap="round"/></svg>
+      <div><h3>Le « Tunnel Vision »</h3><p>Provoqué ou mis en échec, son orgueil prend le dessus : il s'obstine à briser le même défenseur ou gardien en duel direct, devenant prévisible et vulnérable aux pièges tactiques si le capitaine ne le recadre pas.</p></div>
+    </div>
+    <div class="card" style="display:grid;grid-template-columns:80px 1fr;gap:20px;align-items:start">
+      <svg viewBox="0 0 80 80" fill="none" stroke="#d6504a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><rect x="10" y="26" width="52" height="28" rx="4" stroke-opacity=".6"/><rect x="62" y="34" width="8" height="12" rx="2"/><path d="M16 32h10v16H16z" fill="#d6504a" fill-opacity=".5"/><path d="M40 18l-6 18h8l-6 20" stroke="#f3dc9a"/></svg>
+      <div><h3>Le contrecoup physique</h3><p>À force de frapper avec une violence extrême et de pousser son organisme à bout, il s'expose à l'épuisement brutal ou à la blessure musculaire en fin de rencontre, ouvrant des scènes médicales et obligeant le staff à gérer son temps de jeu.</p></div>
+    </div>
+  </div>
+</div></section>
+
+<!-- 5 Objectifs -->
+<section id="objectifs"><div class="wrap">
+  <div class="sec-head rv"><div class="num">V</div><h2>Objectifs RP & <span class="gold">Apport à la Faction</span></h2><div class="meander"></div></div>
+  <div class="tabs rv">
+    <button class="a" data-p="p1">A · Ancrage Zeus</button><button data-p="p2">B · Vestiaire</button><button data-p="p3">C · Impact serveur</button>
+  </div>
+  <div class="panel grid g2 a" id="p1">
+    <div class="card"><h3>L'arc de transcendance physique</h3><p>Oliver cherche le moyen de dépasser ses limites humaines grâce aux méthodes propres à la Zeus. Cet arc ouvre une narration forte autour de sa montée en puissance, des risques encourus et de ses effets secondaires : tension nerveuse accrue, fatigue brutale, scènes médicales et psychologiques.</p></div>
+    <div class="card"><h3>Canaliser sa brutalité pour l'Olympe</h3><p>Partout ailleurs, un attaquant qui cherche à briser moralement et physiquement l'adversaire serait mis à l'écart. La Zeus est la seule équipe dont l'idéologie valide et canalise son tempérament.</p></div>
+  </div>
+  <div class="panel grid g3" id="p2">
+    <div class="card"><h3>Stimuler l'excellence</h3><p>Le statut de « Dieu » se mérite à chaque séance. Il provoque des duels intenses pour pousser titulaires et remplaçants à se surpasser, générant une émulation constante.</p></div>
+    <div class="card"><h3>Forger un bloc offensif</h3><p>Plutôt que de jouer seul, il impose un rythme infernal pour développer des combinaisons chirurgicales avec milieux et attaquants : rivalité sportive, puis synergie.</p></div>
+    <div class="card"><h3>Le bras armé du Capitaine</h3><p>Loyal envers la force et la hiérarchie méritée, il est l'exécutant prêt à imposer la discipline et faire respecter l'autorité face aux éléments perturbateurs.</p></div>
+  </div>
+  <div class="panel grid g3" id="p3">
+    <div class="card"><h3>Défis ciblés & repérages</h3><p>Observer et défier les meilleurs gardiens, défenseurs et capitaines des autres factions (Raimon, Royal Academy, équipes secondaires, joueurs libres) en 1v1/2v2, en laissant toujours de vraies ouvertures RP pour riposter ou l'emporter.</p></div>
+    <div class="card"><h3>Intrigues autour de la Zeus</h3><p>Défendre le territoire et la réputation du club face aux curieux ou espions, tout en laissant transparaître, via les contrecoups de son entraînement, des indices subtils pour nourrir les enquêtes rivales.</p></div>
+    <div class="card"><h3>Avant & après-match</h3><p>Multiplier les échanges tendus en coulisses et les scènes d'après-match avec adversaires, staff et pôle médical : un catalyseur dramatique pour faire évoluer les autres personnages.</p></div>
+  </div>
+</div></section>
+
+<!-- 7 Evolution -->
+<section class="alt" id="evolution"><div class="wrap">
+  <div class="sec-head rv"><div class="num">VII</div><h2>Vision <span class="gold">Long Terme</span></h2><div class="meander"></div></div>
+  <div class="phases rv">
+    <div class="card phase">
+      <svg class="art" viewBox="0 0 400 170" preserveAspectRatio="xMidYMid slice"><rect width="400" height="170" fill="#0d1220"/><circle cx="200" cy="90" r="80" fill="url(#halo)" opacity=".4"/>
+        <g transform="translate(200 85)"><use href="#ball" x="-34" y="-34" width="68" height="68"/>
+        <g stroke="url(#gg)" stroke-width="5" fill="none"><ellipse rx="70" ry="26" transform="rotate(-18)"/><ellipse rx="70" ry="26" transform="rotate(18)" stroke-dasharray="14 8"/></g></g></svg>
+      <div class="in"><small>PHASE 1</small><h3>Le Titan Indompté</h3><p>Il arrive à la Zeus comme une force brute qui ne croit qu'à l'impact physique et doit prouver sa valeur pour gagner sa place.</p></div>
+    </div>
+    <div class="card phase">
+      <svg class="art" viewBox="0 0 400 170" preserveAspectRatio="xMidYMid slice"><rect width="400" height="170" fill="#0d1220"/>
+        <path d="M230 8 150 98h46l-20 66 78-96h-48z" fill="url(#bb)"/><path d="M230 8 150 98h46l-20 66 78-96h-48z" fill="none" stroke="#fff" opacity=".6"/>
+        <g stroke="#d4af5f" stroke-opacity=".5" fill="none"><circle cx="200" cy="85" r="60"/><circle cx="200" cy="85" r="90"/></g></svg>
+      <div class="in"><small>PHASE 2</small><h3>L'Arme de l'Olympe</h3><p>Sous l'autorité du capitaine, il apprend à canaliser sa rage froide pour devenir un maillon létal du collectif, en affrontant le prix physique et mental de sa quête.</p></div>
+    </div>
+    <div class="card phase">
+      <svg class="art" viewBox="0 0 400 170" preserveAspectRatio="xMidYMid slice"><rect width="400" height="170" fill="#0d1220"/><circle cx="200" cy="100" r="95" fill="url(#halo)" opacity=".5"/>
+        <g fill="none" stroke="url(#gg)" stroke-width="5" stroke-linecap="round"><path d="M200 135c-34 0-56-22-60-56M200 135c34 0 56-22 60-56"/><path d="M146 70c-4-10 0-20 8-26M254 70c4-10 0-20-8-26" stroke-width="3"/></g>
+        <path d="M200 20l8 22 24 1-19 15 7 23-20-13-20 13 7-23-19-15 24-1z" fill="url(#gg)"/></svg>
+      <div class="in"><small>PHASE 3</small><h3>La Maîtrise</h3><p>Face à un revers majeur ou un mur infranchissable en tournoi, il choisit : se consumer dans l'obsession, ou atteindre une maîtrise totale de son jeu.</p></div>
+    </div>
+  </div>
+</div></section>
+
+<!-- 8 Relations -->
+<section id="relations"><div class="wrap">
+  <div class="sec-head rv"><div class="num">VIII</div><h2>Relations au sein de <span class="gold">la Zeus</span></h2><div class="meander"></div></div>
+  <div class="net rv">
+    <svg viewBox="0 0 560 260" fill="none">
+      <g stroke="#d4af5f" stroke-opacity=".5" stroke-width="1.5" stroke-dasharray="4 5"><path d="M280 130 280 50M280 130 110 205M280 130 450 205"/></g>
+      <g font-family="Cinzel" font-size="12" font-weight="700" text-anchor="middle">
+        <circle cx="280" cy="130" r="38" fill="#10192b" stroke="url(#gg)" stroke-width="2.5"/><text x="280" y="135" fill="#f3dc9a">OLIVER</text>
+        <circle cx="280" cy="38" r="28" fill="#10192b" stroke="#6fb3ff" stroke-width="2"/><text x="280" y="42" fill="#a9d4ff" font-size="10">CAPITAINE</text>
+        <circle cx="105" cy="210" r="28" fill="#10192b" stroke="#6fb3ff" stroke-width="2"/><text x="105" y="214" fill="#a9d4ff" font-size="10">GARDIEN</text>
+        <circle cx="455" cy="210" r="28" fill="#10192b" stroke="#6fb3ff" stroke-width="2"/><text x="455" y="214" fill="#a9d4ff" font-size="9">REMPLAÇ.</text>
+      </g>
+    </svg>
+  </div>
+  <div class="rel rv">
+    <div class="card"><h3>Avec le Capitaine</h3><p>Un respect exigeant : il le reconnaît comme seul souverain légitime de l'équipe et exécute ses directives, tout en apportant un regard tranchant et sans filtre sur l'efficacité offensive.</p></div>
+    <div class="card"><h3>Avec le Gardien</h3><p>Il le sollicite sans relâche à l'entraînement pour tester la puissance de ses frappes : une rivalité constructive et intense entre l'attaque et la défense du club.</p></div>
+    <div class="card"><h3>Avec les Remplaçants</h3><p>Intransigeant avec ceux qui baissent les bras, il maintient une pression constante pour les pousser à élever leur niveau.</p></div>
+  </div>
+</div></section>
+
+<!-- 9 Extraits -->
+<section class="alt" id="extraits"><div class="wrap">
+  <div class="sec-head rv"><div class="num">IX</div><h2>Extraits <span class="gold">RP</span></h2><div class="meander"></div></div>
+
+  <article class="extract rv">
+    <svg class="scene" viewBox="0 0 800 120" preserveAspectRatio="xMidYMid slice"><defs><linearGradient id="dawn" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a3a66"/><stop offset=".7" stop-color="#e0a35a"/><stop offset="1" stop-color="#f3dc9a"/></linearGradient></defs>
+      <rect width="800" height="120" fill="url(#dawn)"/><circle cx="560" cy="92" r="30" fill="#fff3c9" opacity=".9"/>
+      <path d="M0 98h800v22H0z" fill="#0b1812"/><g stroke="#e7ecdf" stroke-opacity=".6" stroke-width="2" fill="none"><path d="M610 98V62h40v36M610 62h40"/><path d="M610 62l40-0" /></g>
+      <g fill="#07090f"><circle cx="190" cy="66" r="9"/><path d="M178 78h24l6 22h-8l-4 14h-6l-2-12-2 12h-6l-4-14h-8z"/></g><circle cx="262" cy="106" r="6" fill="#f4f1e8"/></svg>
+    <h3>Extrait 1 — L'Entraînement à l'Aube</h3><span class="k">Rituel de précision</span>
+    <p>Le ballon s'écrase contre la barre transversale dans un bruit sourd avant de rebondir au milieu du terrain d'entraînement vide. Arrivé trente minutes avant le reste de l'effectif, Oliver souffle fort, les mains sur les hanches, le regard noir fixé sur la cage. Un tir légèrement trop haut. Pour n'importe qui d'autre, ce serait une frappe impressionnante. Pour lui, c'est une faute impardonnable.</p>
+    <p>— <em>« Encore... »</em> grogne-t-il entre ses dents en récupérant un autre ballon d'un coup de pied sec.</p>
+    <p>Il n'a ni passé dans une grande académie, ni passe-droit pour entrer au Collège Zeus. Juste sa détermination, son instinct devant le but et la certitude qu'il est fait pour évoluer parmi l'élite. S'il faut bousculer les certitudes à l'entraînement, encaisser les chocs et prouver à chaque ballon qu'il a sa place sur l'Olympe, Oliver est prêt à tout pour décrocher le maillot de la Zeus.</p>
+  </article>
+
+  <article class="extract rv">
+    <svg class="scene" viewBox="0 0 800 120" preserveAspectRatio="xMidYMid slice"><rect width="800" height="120" fill="#0a0e18"/>
+      <g stroke="#1b2438" stroke-width="2"><path d="M0 30h800"/></g>
+      <g fill="#141c2e"><rect x="60" y="20" width="70" height="60" rx="3"/><rect x="170" y="20" width="70" height="60" rx="3"/><rect x="560" y="20" width="70" height="60" rx="3"/><rect x="670" y="20" width="70" height="60" rx="3"/></g>
+      <rect x="0" y="92" width="800" height="28" fill="#10162a"/>
+      <g><circle cx="400" cy="62" r="10" fill="#07090f"/><path d="M382 76q18-8 36 0l6 22H376z" fill="#07090f"/></g>
+      <g stroke="#f4f1e8" stroke-width="3" stroke-linecap="round"><path d="M388 94h24" stroke-opacity=".85"/></g>
+      <ellipse cx="400" cy="70" rx="120" ry="48" fill="url(#halo)" opacity=".5"/>
+      <path d="M400 8 380 44h14l-6 22 28-34h-16z" fill="url(#bb)" opacity=".5"/></svg>
+    <h3>Extrait 2 — Le Silence Avant l'Orage</h3><span class="k">Protocole d'isolement</span>
+    <p>À quinze minutes du coup d'envoi, le vestiaire du Collège Zeus est plongé dans un calme religieux, seulement troublé par le bruit régulier d'une bande de strap que l'on déroule et déchire d'un coup sec. Assis à l'écart du reste de l'effectif, Oliver garde la tête baissée, le regard verrouillé sur le sol en béton.</p>
+    <p>Il enroule méthodiquement le tissu blanc autour de ses chevilles, puis de ses phalanges, serrant chaque tour jusqu'à sentir la pression lui pulser sous la peau. Pas un mot. Pas un geste inutile. Autour de lui, l'air semble plus lourd, presque électrique.</p>
+    <p>Lorsqu'un coéquipier s'approche pour lui glisser un mot avant l'entrée sur la pelouse, Oliver relève lentement les yeux. Son regard est glacé, animé uniquement par cette concentration froide qu'il vient de forger dans le silence.</p>
+    <p>— <em>« Ne me parle pas de tactique maintenant,</em> lâche-t-il d'une voix grave et calme en se levant. <em>Dis-leur simplement de ne pas se mettre sur ma trajectoire. »</em></p>
+  </article>
+</div></section>
+
+<!-- 10 Fair play -->
+<section class="final" id="engagement"><div class="wrap">
+  <svg width="70" height="84" viewBox="0 0 40 48" class="bolt" style="margin-bottom:20px"><path d="M24 0 4 26h14l-4 22L36 20H22z" fill="url(#gg)"/></svg>
+  <div class="sec-head rv" style="margin-bottom:30px"><div class="num">X</div><h2>Engagement <span class="gold">Fair-Play</span></h2><div class="meander"></div></div>
+  <div class="grid g2 rv" style="text-align:left;max-width:900px;margin:0 auto 50px">
+    <div class="card"><h3>Faire briller le collectif</h3><p style="text-align:left">Confier ce poste clé à Oliver est un véritable atout RP. Malgré son tempérament tranchant, il sait créer des espaces, fixer les défenseurs et mettre en valeur le capitaine, les milieux et les autres attaquants.</p></div>
+    <div class="card"><h3>Fair-play & évolution narrative</h3><p style="text-align:left">Oliver accepte pleinement la défaite, les sanctions RP ou le banc de touche si le scénario l'exige, transformant chaque revers en scènes d'entraînement intenses, sans jamais monopoliser le ballon au détriment du jeu d'équipe.</p></div>
+  </div>
+  <h2 class="rv gold" style="font-size:clamp(1.6rem,3.5vw,2.6rem)">« Dis-leur de ne pas se mettre sur ma trajectoire. »</h2>
+</div></section>
+
+<footer>Candidature RP · Collège Zeus · Oliver « Le Titan Enchaîné »</footer>
+
+<script>
+const nav=document.getElementById('nav');
+addEventListener('scroll',()=>nav.classList.toggle('s',scrollY>40),{passive:true});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+document.querySelectorAll('.tabs button').forEach(b=>b.onclick=()=>{
+  document.querySelectorAll('.tabs button,.panel').forEach(x=>x.classList.remove('a'));
+  b.classList.add('a');document.getElementById(b.dataset.p).classList.add('a');
+});
+</script>
+</body>
+</html>
